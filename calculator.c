@@ -13,10 +13,17 @@ int main()
         return 1;
     }
 
-    printf("Enter two numbers separated by a space: ");
-    if (scanf("%lf %lf", &a, &b) != 2)
+    printf("Enter the first number: ");
+    if (scanf("%lf", &a) != 1)
     {
-        printf("Please enter two valid numbers.\n");
+        printf("Please enter a valid first number.\n");
+        return 1;
+    }
+
+    printf("Enter the second number: ");
+    if (scanf("%lf", &b) != 1)
+    {
+        printf("Please enter a valid second number.\n");
         return 1;
     }
 
